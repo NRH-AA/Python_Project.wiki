@@ -10,7 +10,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `ANY '/api/auth/logout'`
 
 ## Profiles
-* Users will be able to see their other peoples and their own profile data
+* Users will be able to see other users and their own profile data
 
   * `GET '/api/users/<userId>'`
 
