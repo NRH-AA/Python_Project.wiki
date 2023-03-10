@@ -9,6 +9,11 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST '/api/auth/login'`
   * `ANY '/api/auth/logout'`
 
+## Profiles
+* Users will be able to see their other peoples and their own profile data
+
+  * `GET '/api/users/<userId>'`
+
 ## Posts
 
 * A logged in user can create a post
