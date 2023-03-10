@@ -2,6 +2,13 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+## User
+* A user can create an account, login, and logout
+
+  * `POST '/api/auth/signup'`
+  * `POST '/api/auth/login'`
+  * `ANY '/api/auth/logout'`
+
 ## Posts
 
 * A logged in user can create a post
@@ -10,33 +17,29 @@ This web app uses the following API routes to dynamically update the page to cre
 * Users can view a specific user's posts
 
   * `GET '/api/posts'`
-  * `GET '/api/users/:userId/posts'`
-  * `POST '/api/posts'`
-  * `PUT '/api/posts/:postId'`
-  * `DELETE '/api/posts/:postId'`
+  * `GET/POST '/api/users/<userId>/posts'`
+  * `PUT/PATCH '/api/posts/<postId>'`
+  * `DELETE '/api/posts/<postId>'`
 
 ## Likes
 
 * A logged in user can like or unlike a post with visible confirmation without causing a refresh/redirect.
 
-  * `GET '/api/posts/:postId/likes'`
-  * `POST '/api/posts/:postId/likes'`
-  * `DELETE '/api/likes/:likesid'`
+  * `POST '/api/posts/<postId>/likes'`
+  * `DELETE '/api/likes/<likeId>'`
 
 ## Comments
 
 * A logged in user may delete one of their own comments, removing it from the list of visible comments without causing a refresh/redirect.
 
-  * `GET '/api/posts/:postId/comment'`
-  * `POST '/api/posts/:postId/comment'`
-  * `PUT 'api/posts/:postId/comment`
-  * `DELETE '/api/comments/:commentid'`
+  * `POST '/api/posts/<postId>/comment'`
+  * `PUT 'api/posts/<postId>/comment`
+  * `DELETE '/api/comments/<commentId>'`
 
 ## Follows
 
 * A logged in user can follow and unfollow other users
 * A logged in user can see their followers
 
-  * `GET '/api/users/:userId/followers'`
-  * `POST '/api/users/:userId/followers'`
-  * `DELETE '/api/followers/:followerId'`
+  * `POST '/api/users/<userId>/followers'`
+  * `DELETE '/api/followers/<userId>'`
