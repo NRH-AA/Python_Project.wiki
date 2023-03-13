@@ -8,6 +8,8 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST '/api/auth/signup'`
   * `POST '/api/auth/login'`
   * `ANY '/api/auth/logout'`
+  * `GET '/api/users'`
+  * `GET '/api/users/<userId>'`
 
 ## Profiles
 * Users will be able to see other users and their own profile data
